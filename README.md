@@ -11,34 +11,27 @@ render_discord.py         newest digest -> compact <=1800-char chat post
 docs/                     build output (committed; this is what Pages serves)
 ```
 
-## One-time setup (needs your GitHub account)
+## Setup — already done on this host
 
-1. Create a fine-grained PAT at <https://github.com/settings/tokens?type=beta>
-   - Repository access: your new repo (or "All repositories" if you want the bot to create it)
-   - Permissions: **Contents: Read and write**; add **Administration: Read and write**
-     only if you want `--setup` to create the repo and enable Pages for you.
-   - Expiry: as long as you're comfortable with (90 days is fine; re-issue after).
+Live at <https://quintary1.github.io/news-blast/> (repo `quintary1/news-blast`,
+public, Pages serving `main:/docs`).
 
-2. Store the token on this host — do NOT paste it into chat:
+Auth uses the authenticated `gh` CLI: `publish.py` reads the token from
+`GITHUB_TOKEN`/`GH_TOKEN`, then `gh auth token`, then `~/.hermes/.env`. `gh auth
+setup-git` is configured, so plain `git push` also works.
 
-   ```bash
-   printf 'GITHUB_TOKEN=%s\n' 'ghp_yourtoken' >> ~/.hermes/.env && chmod 600 ~/.hermes/.env
-   ```
+### Rebuilding from scratch / another machine
 
-3. Point the site at your account:
+```bash
+gh auth login                                   # or: echo GITHUB_TOKEN=... >> ~/.hermes/.env
+gh auth setup-git
+gh repo create YOURNAME/news-blast --public
+cp config.example.json config.json              # set repo + base_url
+python3 publish.py --setup                      # build, push, enable Pages from main:/docs
+```
 
-   ```bash
-   cd ~/news-blast && cp config.example.json config.json && nano config.json
-   # repo: "YOURNAME/news-blast", base_url: "https://YOURNAME.github.io/news-blast"
-   ```
-
-4. First publish (creates the repo, enables Pages from main:/docs, pushes):
-
-   ```bash
-   cd ~/news-blast && python3 publish.py --setup
-   ```
-
-   The site goes live at https://YOURNAME.github.io/news-blast/ a minute or two later.
+`--setup` enables Pages *after* the first push on purpose: creating Pages on a repo
+with no commits returns 404.
 
 ## Daily
 

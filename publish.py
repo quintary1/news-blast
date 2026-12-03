@@ -175,9 +175,6 @@ def main() -> None:
     if not tok:
         die("no GITHUB_TOKEN found in the environment or ~/.hermes/.env — cannot push")
 
-    if args.setup:
-        setup(cfg, tok)
-
     remote = f"https://github.com/{cfg['repo']}.git"
     askpass = ROOT / ".work" / "askpass.sh"
     askpass.parent.mkdir(exist_ok=True)
@@ -191,6 +188,8 @@ def main() -> None:
     if push.returncode != 0:
         die(f"git push failed:\n{(push.stderr or push.stdout)[:1200]}")
     print(f"pushed to {cfg['repo']} ({cfg['branch']})")
+    if args.setup:
+        setup(cfg, tok)  # after the first push: a repo with no commits 404s on Pages creation
     print(f"site: {cfg['base_url']}")
 
 
