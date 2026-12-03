@@ -4,10 +4,12 @@ Daily local-news digest for Red Deer & area: research -> JSON -> static site -> 
 with a short post to Discord #news-blast linking the day's page.
 
 ```
-digests/YYYY-MM-DD.json   one file per day (source of truth: headline, summary, outlet, url)
-generate.py               JSON -> docs/ (index, per-day pages, archive, RSS, style.css)
+digests/YYYY-MM-DD.json   one file per day (source of truth: headline, summary, outlet, url, image)
+fetch_images.py           adds a lead photo per story (og:image) into images/ + writes it to the JSON
+generate.py               JSON -> docs/ (index, per-day pages, archive, RSS, style.css, images)
 publish.py                generate + git commit + push to GitHub (Pages serves main:/docs)
 render_discord.py         newest digest -> compact <=1800-char chat post
+images/                   downloaded photos (committed; generator copies them into docs/images)
 docs/                     build output (committed; this is what Pages serves)
 ```
 
@@ -36,9 +38,14 @@ with no commits returns 404.
 ## Daily
 
 ```bash
-cd ~/news-blast && python3 publish.py          # rebuild + push
-python3 render_discord.py                      # compact post text for Discord
+cd ~/news-blast && python3 fetch_images.py --date $(TZ=America/Edmonton date +%F)   # photos
+python3 publish.py                                                                    # rebuild + push
+python3 render_discord.py                                                             # chat post text
 ```
+
+`fetch_images.py` falls back to the `images.weserv.nl` proxy when a CDN is unreachable
+(rdnewsNOW's `media-cdn.socastsrm.com` times out from this host) and prunes image files
+no digest references. Pillow lives in `~/.venvs/imgen`; the script re-execs itself there.
 
 ## Layout note
 
