@@ -53,6 +53,12 @@ def token() -> str | None:
     tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if tok:
         return tok.strip()
+    try:  # fall back to the gh CLI's stored credential
+        out = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, timeout=20)
+        if out.returncode == 0 and out.stdout.strip():
+            return out.stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        pass
     env_file = Path(os.path.expanduser("~/.hermes/.env"))
     if env_file.exists():
         for line in env_file.read_text(encoding="utf-8").splitlines():
