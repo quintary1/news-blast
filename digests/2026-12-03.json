@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "sections": [
+    {
+      "name": "Red Deer area",
+      "items": [
+        {
+          "headline": "County council rejects $300M data centre",
+          "summary": "Council voted 4-3 against a Junction 42 planning amendment, then unanimously rejected the rezoning. Wave Infrastructure's five-megawatt AI facility near Penhold is stalled after a five-hour hearing with 40 speakers, and the county will revisit its data centre rules.",
+          "source": "rdnewsNOW",
+          "url": "https://rdnewsnow.com/2026/12/02/red-deer-county-council-rejects-proposed-data-centre/"
+        },
+        {
+          "headline": "Hospital fire traced to penthouse wall",
+          "summary": "A smouldering fire in a fourth-floor wall above patient units brought three engines after smoke was reported at 8:30 a.m. Patients were moved as a precaution, no one was hurt, and services were normal by late morning.",
+          "source": "rdnewsNOW",
+          "url": "https://rdnewsnow.com/2026/12/02/construction-fire-doused-at-red-deer-regional-hospital-centre/"
+        }
+      ]
+    },
+    {
+      "name": "Edmonton",
+      "items": [
+        {
+          "headline": "Speed limits cut to 40 km/h in 12 business areas",
+          "summary": "Edmonton installs 40 km/h signs this month on a dozen commercial stretches, including Jasper Avenue. The city links its 2021 default limit to 25 per cent fewer collisions and 31 per cent fewer injuries.",
+          "source": "CBC Edmonton",
+          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-business-area-speed-limit-reduction-9.7445330"
+        }
+      ]
+    },
+    {
+      "name": "Calgary",
+      "items": [
+        {
+          "headline": "Fire budget $25M short of request",
+          "summary": "Calgary's draft 2027-30 budget adds $43 million to fire funding by 2030, about $25 million below the service's request. Chief Steve Dongworth says the gap will stress crews as council weighs a 15 per cent tax hike.",
+          "source": "CBC Calgary",
+          "url": "https://www.cbc.ca/news/canada/calgary/fire-department-budget-9.7443542"
+        }
+      ]
+    },
+    {
+      "name": "Alberta",
+      "items": [
+        {
+          "headline": "Restricted library books moved to warehouse",
+          "summary": "Calgary Public Library will store Bill 28 restricted titles in a warehouse from Jan. 1, available only by hold. The rules apply to public libraries across Alberta.",
+          "source": "CBC Calgary",
+          "url": "https://www.cbc.ca/news/canada/calgary/library-restrictions-2027-9.7445738"
+        }
+      ]
+    }
+  ]
+}
