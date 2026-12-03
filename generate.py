@@ -61,7 +61,11 @@ article.item:hover{border-color:var(--accent);transform:translateY(-1px)}
 article.item h3{margin:0 0 8px;font-size:1.06rem;line-height:1.35;letter-spacing:-.01em}
 article.item h3 a{color:var(--ink)}
 article.item h3 a:hover{color:var(--accent)}
-article.item p{margin:0 0 12px;color:var(--ink);opacity:.9}
+article.item p{margin:0 0 12px;color:var(--ink);opacity:.92;font-size:16.5px;line-height:1.68}
+a.thumb-link{display:block;margin:0 0 14px}
+img.thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;
+background:var(--panel-2);border:1px solid var(--line)}
+p.credit{margin:6px 0 0;font-size:11.5px;color:var(--muted);opacity:1;letter-spacing:.01em}
 footer.src{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 footer.src span.pill{background:var(--tag);color:var(--accent);border-radius:999px;
 padding:2px 9px;font-weight:600;letter-spacing:.01em}
@@ -119,10 +123,17 @@ def render_page(digest, all_digests, *, root_prefix: str = "", canonical: str = 
             url = it.get("url") or "#"
             summary = (it.get("summary") or "").strip()
             src = it.get("source") or ""
+            image = it.get("image") or ""
+            thumb = (f'<a class="thumb-link" href="{esc(url)}"><img class="thumb" '
+                     f'src="{root_prefix}{esc(image)}" alt="" loading="lazy" decoding="async"></a>'
+                     if image else "")
+            credit = (f'<p class="credit">Photo: {esc(it.get("image_credit") or "")}</p>'
+                      if image and it.get("image_credit") else "")
             cards.append(f"""      <article class="item">
+        {thumb}
         <h3><a href="{esc(url)}">{esc(it.get('headline',''))}</a></h3>
         {f'<p>{esc(summary)}</p>' if summary else ''}
-        <footer class="src">{f'<span class="pill">{esc(src)}</span>' if src else ''}<a href="{esc(url)}">Read the story</a></footer>
+        <footer class="src">{f'<span class="pill">{esc(src)}</span>' if src else ''}<a href="{esc(url)}">Read the story</a></footer>{credit}
       </article>""")
         tiers.append(f"""  <section class="tier">
     <h2 class="tier">{esc(section.get('name',''))}</h2>
@@ -257,6 +268,10 @@ def main() -> None:
         shutil.rmtree(out_dir)
     (out_dir / "digests").mkdir(parents=True)
     (out_dir / "style.css").write_text(STYLE + "\n", encoding="utf-8")
+    # images/ lives outside the build dir (sqlite-free, committed once per story)
+    src_images = ROOT / "images"
+    if src_images.is_dir():
+        shutil.copytree(src_images, out_dir / "images")
 
     for d in digests:
         page = render_page(d, digests, root_prefix="../",
