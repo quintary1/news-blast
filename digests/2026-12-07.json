@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "sections": [
+    {
+      "name": "Red Deer area",
+      "items": [
+        {
+          "headline": "Red Deer Polytechnic receives $1M investment for Campus Energy Living Lab",
+          "summary": "Red Deer Polytechnic has secured a $1-million, five-year investment from BGIS Global Integrated Solutions to expand its Campus Energy Living Lab. The partnership will use the campus as a real-world testbed for energy generation, building operations, and facility performance, combining RDP's applied research expertise with BGIS's operational data and engineering knowledge. The first project, a C-Polar Indoor Air Quality pilot, will test advanced filtration and air-quality monitoring technologies in an operating campus environment to assess their potential to improve air quality while reducing energy use and maintenance costs. Researchers will compare two similar air-handling units to establish baseline performance before introducing the technology. RDP President Stuart Cullum said the living lab creates a pathway to move promising ideas toward commercialization while giving students hands-on experience with technologies shaping the future of industry. The partnership also focuses on energy optimization, digital twins, battery storage, microgrids, AI-driven smart building technologies, and workforce development.",
+          "source": "CentralAlbertaOnline",
+          "url": "https://centralalbertaonline.com/articles/rdp-receives-1m-investment-for-energy-research",
+          "image": "images/5c520eca4798d6a5.jpg",
+          "image_credit": "CentralAlbertaOnline"
+        },
+        {
+          "headline": "Red Deer city council to consider next steps on Highway 2 widening impacts",
+          "summary": "Red Deer city council is set to deliberate on what the city should request from the Government of Alberta to address the loss of parkland and other impacts from the provincial Highway 2 widening project. The province is moving forward with widening the highway between 32 Street and Highway 11, which includes replacing the Red Deer River bridge and reconfiguring interchanges. City administration has prepared a report outlining potential compensation requests for lost municipal parkland, environmental impacts, and disruption to local traffic patterns during construction. Council will review the report and determine a formal position to present to the province. The project is part of Alberta's long-term plan to expand the QEII corridor, but municipal leaders have raised concerns about inadequate consultation and mitigation for affected communities. Residents near the corridor have also voiced worries about noise, property values, and access changes.",
+          "source": "rdnewsNOW",
+          "url": "https://rdnewsnow.com/2026/12/04/red-deer-city-council-to-consider-next-steps-on-impacts-of-highway-2-widening-project/",
+          "image": "images/a2c568a993e38934.jpg",
+          "image_credit": "rdnewsNOW"
+        }
+      ]
+    },
+    {
+      "name": "Edmonton",
+      "items": [
+        {
+          "headline": "72-year-old woman killed in north Edmonton pedestrian crash",
+          "summary": "A 72-year-old woman died Sunday morning after being struck by an SUV while crossing 167 Avenue near 97 Street in north Edmonton. Edmonton police said the woman was attempting to cross outside a marked crosswalk around 7:30 a.m. when she was hit by a 60-year-old man driving an SUV. Sgt. Richard Windover noted it was still quite dark at the time and the location is not well-lit. The driver remained on scene and was not injured; police say neither speed nor alcohol are believed to be factors. The woman was taken to hospital where she died. EPS Major Collisions Unit is investigating and asking anyone who witnessed the crash to come forward. The incident highlights ongoing pedestrian safety concerns in Edmonton, where the city has been expanding 40 km/h speed limits in high-traffic areas.",
+          "source": "CTV News Edmonton",
+          "url": "https://www.ctvnews.ca/edmonton/article/72-year-old-woman-dead-after-crash-in-north-edmonton",
+          "image": "images/25ec5984c1071268.jpg",
+          "image_credit": "CTV News Edmonton"
+        },
+        {
+          "headline": "Beaumont ends photo radar program after contractor exits",
+          "summary": "The City of Beaumont has ended its automated traffic enforcement program effective December 6 after its contractor notified the city in June that it would not renew the contract, citing financial infeasibility under provincial regulations that significantly reduced enforcement locations. Photo radar tickets issued before the deadline remain valid and payable. Net revenue from the program had been allocated to traffic safety initiatives such as crosswalk upgrades, and the city says it is evaluating other funding sources to maintain community safety as Beaumont continues to grow. The decision reflects a broader trend in Alberta municipalities reassessing photo radar programs following the province's 2023 restrictions on where automated enforcement can operate. City officials say they remain committed to traffic safety and are exploring alternative approaches including increased police presence and traffic calming measures.",
+          "source": "Edmonton Journal",
+          "url": "https://edmontonjournal.com/beaumont/photo-radar-in-beaumont-ends-december-6",
+          "image": "images/6d7f27f8d7df1346.jpg",
+          "image_credit": "Edmonton Journal"
+        }
+      ]
+    },
+    {
+      "name": "Calgary",
+      "items": [
+        {
+          "headline": "Calgary Green Line spending nears $2B as construction ramps up",
+          "summary": "Calgary has spent nearly $2 billion on its Green Line LRT project as construction accelerates along the southeast portion of the route, with city councillors receiving a progress update Monday. According to a presentation for the executive committee, the city had spent more than $1.93 billion as of October 31, including $270.6 million in 2026, while total committed spending has reached nearly $2.28 billion. Three construction projects were completed since September, including the Blackfoot Trail and 78th Avenue LRT bridges and the Ogden Block demolition. Work is underway on the vehicle maintenance and storage facility and the elevated guideway along 114th Avenue and Barlow Trail, while a contract for the Bow River crossing has been awarded to Aecon with mobilization expected before year-end. Twelve contracts have been awarded with five more out for bid. Administration identified risks including tariffs, inflation, unexpected ground conditions, utility relocation delays, potential contractor disputes, and late design changes, though no new cost overruns or timeline changes were reported.",
+          "source": "CTV News Calgary",
+          "url": "https://www.ctvnews.ca/calgary/article/calgarys-green-line-spending-nears-2-billion-as-construction-ramps-up",
+          "image": "images/05a5707b57148b4b.jpg",
+          "image_credit": "CTV News Calgary"
+        },
+        {
+          "headline": "Premier Smith offers to help Calgary lobby Ottawa for C-Train tariff relief",
+          "summary": "Premier Danielle Smith said Saturday the province will assist Calgary in seeking federal tariff relief on new C-Train cars that face a 25 per cent Canadian retaliatory tariff on American goods. The city is updating its C-Train fleet with cars from a U.S. supplier that was the best available option, but the tariffs could add an estimated $49 million to the project cost. Mayor Jeromy Farkas previously called on the federal government for relief, writing to Finance Minister Francois-Philippe Champagne in October without response. On her radio show, Smith said she has asked Jobs and Economy Minister Joseph Schow to explore tariff remission options, noting Ottawa collects the counter-tariff revenue and can offer relief. The federal finance ministry confirmed a formal application process exists for municipalities seeking remission when goods cannot be sourced from non-U.S. suppliers and where economic harm would result. It remains unclear whether Calgary has formally applied through that process.",
+          "source": "CTV News Calgary",
+          "url": "https://www.ctvnews.ca/calgary/article/danielle-smith-offers-to-help-calgary-lobby-ottawa-for-tariff-relief-on-new-c-train-cars",
+          "image": "images/b06ae9c7c1d4cb3c.jpg",
+          "image_credit": "CTV News Calgary"
+        }
+      ]
+    },
+    {
+      "name": "Alberta",
+      "items": [
+        {
+          "headline": "Alberta pipeline bill passes with industry support after amendment",
+          "summary": "Alberta's Bill 45, the Natural Gas Infrastructure Act, passed third reading in the legislature Tuesday with supportive comments from TC Energy and Canadian Utilities, averting a potential dispute over legislation that gives the province more power over natural gas pipeline planning and construction. TC Energy CEO François Poirier had warned in a November 21 letter to Premier Danielle Smith of \"market instability\" if the bill undermined the integrated infrastructure TC and Canadian Utilities have operated collaboratively for nearly two decades. The version that passed includes an amendment striking a section regarding pre-existing system planning agreements, addressing industry concerns. Poirier said in a government release that the bill provides greater certainty and demonstrates what can be achieved when government and industry collaborate. The legislation enables creation of a Crown corporation to plan and potentially build gas transmission infrastructure, responding to a cabinet report that identified TC's dominant position as a \"market failure\" leaving key growth regions unable to access gas. The bill comes into force upon proclamation.",
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities-9.7446352",
+          "image": "images/6ef8b48ac4b79d62.jpg",
+          "image_credit": "CBC News"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "items": [
+        {
+          "headline": "Interac detects AI-assisted data breach affecting 7,900 people",
+          "summary": "Interac disclosed Saturday it detected an AI-assisted \"data security incident\" on November 23 that was contained within 24 hours with help from a third-party cybersecurity firm. An unauthorized party used AI-assisted methods to access non-critical administrative reporting tools, compromising basic information of approximately 3,600 customers and 4,300 employees — names, email addresses, and payment card numbers not linked to identifying details. No customer-facing services including Interac Debit, e-Transfer, or Interac Verified were affected, and the company says no specific action is needed by users. Interac's risk and compliance officer Mario Falvo said the company is strengthening cybersecurity defences in response. The breach is the latest in a string of AI-enabled cyberattacks on Canadian institutions, with experts warning that automated tools are accelerating exploitation of known vulnerabilities. Security analysts advise Canadians concerned about financial institution breaches to maintain redundancies such as physical cash reserves and accounts at multiple banks.",
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/interac-data-security-9.7450260",
+          "image": "images/c6066c319f04c57d.jpg",
+          "image_credit": "CBC News"
+        }
+      ]
+    }
+  ]
+}
