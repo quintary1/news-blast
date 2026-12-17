@@ -16,7 +16,7 @@
           "headline": "Government of Alberta investigating cybersecurity incident",
           "summary": "The Government of Alberta is investigating and responding to a cybersecurity incident involving its information technology systems. Officials said they are working to assess the full scope and impact of the breach and have engaged cybersecurity experts. The province has not disclosed what data may have been accessed or which departments are affected. The investigation comes as CTV News reported the government confirmed hackers broke into systems and stole personal information. Albertans are advised to monitor for suspicious activity.",
           "source": "Red Deer Advocate",
-          "url": "https://reddeeradvocate.com/author/none/",
+          "url": "https://reddeeradvocate.com/2026/12/16/government-of-alberta-investigation-cybersecurity-incident/",
           "image": "images/5ee905d5abbb6470.jpg",
           "image_credit": "Red Deer Advocate"
         },
@@ -24,7 +24,7 @@
           "headline": "Red Deer outdoor rinks open for the season Friday",
           "summary": "Outdoor rinks at 33 locations across the City of Red Deer will open for the season on Friday, Dec. 18. Parks crews have been flooding and preparing ice surfaces at boarded and non-boarded rinks, as well as the Bower Ponds and Rotary Recreation Park oval. The city reminds skaters to wear helmets, check ice conditions before use, and stay off rinks marked as closed. Warming shacks will be open daily from 4 p.m. to 9 p.m. on weekdays and 1 p.m. to 9 p.m. on weekends and holidays.",
           "source": "Red Deer Advocate",
-          "url": "https://reddeeradvocate.com/author/none/",
+          "url": "https://reddeeradvocate.com/2026/12/16/red-deers-outdoor-rinks-open-for-the-season-this-friday/",
           "image": "images/5ee905d5abbb6470.jpg",
           "image_credit": "Red Deer Advocate"
         },
@@ -53,7 +53,7 @@
           "headline": "Lithium-ion battery fire displaces 13 residents from Edmonton apartment",
           "summary": "An early morning fire caused by a charging e-scooter lithium-ion battery displaced 13 residents from a Boyle Street apartment building on Dec. 16. Edmonton Fire Rescue Services responded to the scene and contained the blaze to one unit. No injuries were reported, but the building sustained smoke and water damage. Fire officials are urging residents to use only certified chargers, avoid charging e-bikes and e-scooters overnight or unattended, and never block exits with charging devices.",
           "source": "Edmonton Journal",
-          "url": "https://edmontonjournal.com/",
+          "url": "https://edmontonjournal.com/news/central-edmonton-fire-lithium-ion-battery-e-scooter/",
           "image": "images/6d7f27f8d7df1346.jpg",
           "image_credit": "Edmonton Journal"
         },
@@ -73,8 +73,8 @@
         {
           "headline": "Alberta government confirms data breach after hackers steal personal information",
           "summary": "The Alberta government has confirmed hackers broke into government systems and stole personal information. Officials are assessing the scope and impact of the breach, which was discovered on Dec. 16. Premier Danielle Smith had earlier said Alberta was 'at the forefront' of patching vulnerabilities. The province has engaged cybersecurity experts and notified relevant authorities. Albertans whose data may have been compromised are being advised to monitor accounts and report suspicious activity.",
-          "source": "CTV News Calgary",
-          "url": "https://calgary.ctvnews.ca/video/2026/12/17/alberta-government-confirms-it-was-hacked/"
+          "source": "CTV News Edmonton",
+          "url": "https://www.ctvnews.ca/edmonton/article/province-confirms-cybersecurity-breach-hours-after-smith-says-alberta-at-the-forefront-of-patching/"
         },
         {
           "headline": "Alberta and Ottawa to announce child-care funding future Thursday",
