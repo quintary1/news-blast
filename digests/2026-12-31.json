@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "name": "Red Deer area",
+      "items": [
+        {
+          "headline": "Red Deer County building permits up 26 per cent in 2026",
+          "summary": "Red Deer County issued 398 building permits as of December 1, a 26.3 per cent increase over the 308 permits in all of 2025. The value of approved construction reached $94.3 million, up from $88.1 million last year. The residential sector drove growth with 279 housing starts by end of November, raising the five-year average to 161 units annually. Major projects include the $241 million P&H Milling flour mill in Springbrook and conversion of two Harvard Park airport buildings into apartments. County fire rescue responded to 1,090 emergencies and patrol services issued 2,692 violation tickets.",
+          "source": "Red Deer Advocate",
+          "url": "https://reddeeradvocate.com/2026/12/30/red-deer-county-building-permits-up-in-2026/",
+          "image": "images/7e297be384ac75e9.jpg",
+          "image_credit": "Red Deer Advocate"
+        },
+        {
+          "headline": "Red Deer Public Schools exceed provincial averages for Indigenous graduation rates",
+          "summary": "Indigenous students in Red Deer Public Schools completed high school within four years at a rate of 74.4 per cent, nearly six percentage points above the provincial average, and within five years at 75.3 per cent, seven points above average. FNMI Learning Services director Hayley Christen, retiring after 13 years, credited the division's four pillars of teacher capacity, community connections, cultural connections, and curriculum. Diploma exam results showed 85.5 per cent of self-identified Indigenous learners met the acceptable standard, 9.3 points above provincial average, with 100 per cent pass rates in Social Studies 30-1, Biology 30, and Chemistry 30. The three-year completion rate of 54.6 per cent remains below the provincial average, which Christen hopes will improve.",
+          "source": "rdnewsNOW",
+          "url": "https://rdnewsnow.com/2026/12/30/red-deer-public-making-strides-in-indigenous-student-achievement/",
+          "image": "images/7764c1ba75b5f1db.jpg",
+          "image_credit": "rdnewsNOW"
+        },
+        {
+          "headline": "Taxi driver assaulted with weapon on Highway 2 near Blackfalds",
+          "summary": "Blackfalds RCMP are investigating after a taxi driver was attacked with a weapon by a passenger while driving south on Highway 2 toward Red Deer at 5:21 a.m. on December 27. The suspect, described as a six-foot Caucasian male with a buzz cut, short beard, dark hoodie and dress pants carrying a cross-body bag, was picked up by another vehicle that continued southbound. EMS treated the driver for minor injuries at the scene. Police believe the second driver may have been a good samaritan unaware of the assault. Anyone with information is asked to contact Blackfalds RCMP at 403-885-3333.",
+          "source": "Red Deer Advocate",
+          "url": "https://reddeeradvocate.com/2026/12/30/taxi-driver-assaulted-with-a-weapon-says-blackfalds-rcmp/",
+          "image": "images/7ebac3ebf263ef67.jpg",
+          "image_credit": "Red Deer Advocate"
+        },
+        {
+          "headline": "Red Deer Rebels snap three-game skid with 4-1 win over Swift Current Broncos",
+          "summary": "The Rebels ended their losing streak Wednesday with a 4-1 victory over the Swift Current Broncos at the InnovationPlex. Forward Poul Andersen led with a goal and two assists, while Cameron Kuzma and Keets Fawcett each added a goal and an assist. Goaltender Nathan Salisbury made 17 saves on 18 shots. The Rebels led 2-0 after the first period on goals by Cole Temple and Kuzma, Andersen scored in the second, and Fawcett added an empty-net power-play goal late in the third. Red Deer moves into third place in the Eastern Conference at 21-11-3-2 and travels to Calgary to face the Hitmen on New Year's Day.",
+          "source": "rdnewsNOW",
+          "url": "https://rdnewsnow.com/2026/12/30/rebels-snap-three-game-skid-in-win-over-broncos/",
+          "image": "images/0c5722d538362d02.jpg",
+          "image_credit": "rdnewsNOW"
+        }
+      ]
+    },
+    {
+      "name": "Edmonton",
+      "items": [
+        {
+          "headline": "Alberta ER wait times surge past nine hours at Edmonton hospitals over holidays",
+          "summary": "Emergency department wait times spiked across Alberta on Tuesday, with Grey Nuns Community Hospital in Edmonton showing over nine hours and Misericordia Community Hospital above eight hours on the AHS live tracker. University of Alberta and Royal Alexandra hospitals recorded waits exceeding six hours, as did Calgary's Foothills Medical Centre, Strathcona Community Hospital in Sherwood Park, and Grande Prairie Regional Hospital. No Alberta ER showed a wait below two hours at 4:30 p.m. Experts attribute the surge to seasonal clinic closures and concurrent circulation of influenza, COVID-19, and RSV, with emergency physicians warning the system lacks a comprehensive surge strategy and often operates in 'disaster mode' during the holidays.",
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/calgary/emergency-department-waits-alberta-9.7476800",
+          "image": "images/469498e586861af0.jpg",
+          "image_credit": "CBC News"
+        },
+        {
+          "headline": "Two seriously injured after being struck while pulled over on Anthony Henday Drive",
+          "summary": "Two people were hospitalized Monday evening after their vehicle was hit while stopped on the shoulder of Anthony Henday Drive to inspect a mechanical issue with their truck and trailer. The collision occurred on the northeast leg of the ring road. Edmonton Police Service responded to the scene and both occupants were transported to hospital with serious but non-life-threatening injuries. The incident highlights the dangers of roadside stops on high-speed freeways; police advise motorists with vehicle issues to exit at the nearest off-ramp or pull into a safe parking area whenever possible rather than remaining on the shoulder.",
+          "source": "Edmonton CityNews",
+          "url": "https://edmonton.citynews.ca/2026/12/30/two-seriously-injured-in-collision-after-pulling-truck-over-on-edmontons-anthony-henday/"
+        },
+        {
+          "headline": "Edmonton police respond to 1,900 calls over Christmas weekend, prepare for New Year's Eve",
+          "summary": "Edmonton Police Service handled approximately 1,900 calls for service during the Christmas break, including a Christmas Day homicide investigation, 80 traffic collisions, and roughly 280 family violence calls. Acting Insp. Ivan Dascavich noted officers also assisted with a baby delivery during the busy period. A fatal officer-involved shooting at a west Edmonton bar on Christmas weekend is under investigation by the Alberta Serious Incident Response Team. With New Year's Eve approaching, EPS is deploying additional downtown resources and urging the public to plan safe rides home and avoid driving impaired.",
+          "source": "Edmonton CityNews",
+          "url": "https://edmonton.citynews.ca/2026/12/30/coming-off-busy-christmas-weekend-edmonton-police-prepare-for-new-years-eve/"
+        }
+      ]
+    },
+    {
+      "name": "Calgary",
+      "items": [
+        {
+          "headline": "City of Calgary issues RFP to purchase up to 700 transit buses over two years",
+          "summary": "Calgary Transit issued a request for proposals on December 29 to buy up to 700 new buses, including 40-foot and 60-foot low-floor diesel and compressed natural gas models, following council's approval of a 2027-30 budget allocating up to $400 million for fleet expansion. The procurement aims to replace aging buses nearing end of service life and support RouteAhead's goal of drastically increasing bus and LRT frequency. A conventional 40-foot diesel bus costs roughly $1.05 million. First deliveries are expected in 2028 or 2029. The city is also procuring 120 Nova LFSe+ electric buses, funded partly by a federal grant, with all 120 slated for service by end of 2028. A new maintenance facility in Manchester-Burns industrial area will double central Calgary's bus storage capacity.",
+          "source": "Calgary Herald",
+          "url": "https://calgaryherald.com/news/city-of-calgary-issues-rfp-to-purchase-hundreds-more-transit-buses/",
+          "image": "images/44282821e4c6efd2.jpg",
+          "image_credit": "Calgary Herald"
+        },
+        {
+          "headline": "Calgary pair arrested after dating-app victims drugged, extorted, threatened with hammer",
+          "summary": "Calgary police arrested a 44-year-old man and 39-year-old woman for a series of robberies beginning in mid-November that targeted people met through a dating app. Victims were lured to a north-central Calgary townhome where they were threatened with a knife and hammer, forced to withdraw cash, send e-transfers, and in one case drugged and robbed after losing consciousness. The suspects seized banking information, credit cards, and forced a victim to purchase a cellphone. On December 23, a victim escaped and called police, leading to a raid that recovered the hammer, stolen documents, and licence plates. Both accused face multiple charges including robbery, extortion, and unlawful confinement. Police urge dating-app users to meet in public, share plans with trusted contacts, and never share financial details.",
+          "source": "CBC Calgary",
+          "url": "https://www.cbc.ca/news/canada/calgary/calgary-dating-app-arrests-9.7477296",
+          "image": "images/32ee3a5516733e52.jpg",
+          "image_credit": "CBC Calgary"
+        }
+      ]
+    },
+    {
+      "name": "Alberta",
+      "items": [
+        {
+          "headline": "Sturgeon County escalates push for Highway 28 twinning citing fatal collisions and industrial traffic",
+          "summary": "Sturgeon County Mayor Alanna Hnatiw and council are intensifying pressure on the Alberta government to accelerate twinning of Highway 28 northeast of Edmonton. The corridor serves as a key industrial route connecting several communities and has seen a surge in heavy truck traffic and fatal collisions. County officials argue the current two-lane configuration is inadequate for present volumes and that residents can no longer wait for safety improvements. The county has been advocating for years and is now demanding a firm timeline and funding commitment from the province. Highway 28 twinning has been identified as a priority but remains unfunded in the current capital plan.",
+          "source": "CBC Edmonton",
+          "url": "https://www.cbc.ca/news/canada/edmonton/sturgeon-county-alberta-highway-28-twinning-9.7476908",
+          "image": "images/814a6f1b2b424dce.jpg",
+          "image_credit": "CBC Edmonton"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "items": [
+        {
+          "headline": "Statistics Canada to release 2026 census results in seven waves starting February 10, 2027",
+          "summary": "Statistics Canada announced the 2026 Census of Population results will be released in stages throughout 2027, beginning February 10 with population and dwelling counts. Six additional releases will follow, concluding December 1, 2027, covering topics including age, gender, income, housing, Indigenous identity, immigration, education, and labour. The 2026 census, conducted in May, achieved one of the highest response rates ever recorded. The data will inform federal transfer payments, electoral boundaries, and planning for health care, education, and infrastructure across all levels of government. Communities will receive local population figures within a day of each release.",
+          "source": "Global News",
+          "url": "https://globalnews.ca/news/12210027/2026-census-results-schedule/",
+          "image": "images/4f146a04c1255878.jpg",
+          "image_credit": "Global News"
+        }
+      ]
+    }
+  ]
+}
